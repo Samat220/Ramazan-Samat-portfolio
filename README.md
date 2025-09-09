@@ -249,12 +249,12 @@ This project is licensed under the MIT License - see the [LICENSE](LICENSE) file
 - Animations using CSS transforms and transitions
 - Color palette inspired by Tailwind CSS
 - Typography scale based on modern design systems
+- Inspired by protfolio design of Brittany Chiang
 
 ## 📧 Contact
 
-Your Name - [your.email@example.com](mailto:your.email@example.com)
+Ramazan Samat - [samatramazan.dev@gmail.com](mailto:samatramazan.dev@gmail.com)
 
-Project Link: [https://github.com/yourusername/portfolio](https://github.com/yourusername/portfolio)
 
 ---
 
